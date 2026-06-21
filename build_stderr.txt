@@ -1,0 +1,3 @@
+make.exe[2]: *** [CMakeFiles/DormRestaurantManagementSystem.dir/DormRestaurantManagementSystem_autogen/mocs_compilation.cpp.obj] Erreur 1
+make.exe[1]: *** [CMakeFiles/DormRestaurantManagementSystem.dir/all] Erreur 2
+make.exe: *** [all] Erreur 2

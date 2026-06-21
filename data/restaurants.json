@@ -1,0 +1,10 @@
+[
+    {
+        "capacity": 500,
+        "id": 1,
+        "location": "Central Campus",
+        "menus": [
+        ],
+        "name": "Nexus Dining Hall"
+    }
+]

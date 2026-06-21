@@ -1,0 +1,45 @@
+﻿make: entrant dans le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+"C:/Program Files/CMake/bin/cmake.exe" -S"C:/Users/Expert Info/Desktop/CS/OOP/project" -B"C:/Users/Expert Info/Desktop/CS/OOP/project/build" --check-build-system CMakeFiles/Makefile.cmake 0
+"C:/Program Files/CMake/bin/cmake.exe" -E cmake_progress_start "C:/Users/Expert Info/Desktop/CS/OOP/project/build/CMakeFiles" "C:/Users/Expert Info/Desktop/CS/OOP/project/build//CMakeFiles/progress.marks"
+C:/PROGRA~2/GnuWin32/bin/bin/make  -f CMakeFiles/Makefile2 all
+make[1]: entrant dans le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+C:/PROGRA~2/GnuWin32/bin/bin/make  -f CMakeFiles/DormRestaurantManagementSystem_autogen_timestamp_deps.dir/build.make CMakeFiles/DormRestaurantManagementSystem_autogen_timestamp_deps.dir/depend
+make[2]: entrant dans le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+"C:/Program Files/CMake/bin/cmake.exe" -E cmake_depends "Unix Makefiles" "C:/Users/Expert Info/Desktop/CS/OOP/project" "C:/Users/Expert Info/Desktop/CS/OOP/project" "C:/Users/Expert Info/Desktop/CS/OOP/project/build" "C:/Users/Expert Info/Desktop/CS/OOP/project/build" "C:/Users/Expert Info/Desktop/CS/OOP/project/build/CMakeFiles/DormRestaurantManagementSystem_autogen_timestamp_deps.dir/DependInfo.cmake" "--color=" DormRestaurantManagementSystem_autogen_timestamp_deps
+make[2]: quittant le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+C:/PROGRA~2/GnuWin32/bin/bin/make  -f CMakeFiles/DormRestaurantManagementSystem_autogen_timestamp_deps.dir/build.make CMakeFiles/DormRestaurantManagementSystem_autogen_timestamp_deps.dir/build
+make[2]: entrant dans le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+make[2]: Rien Ó faire pour ½ CMakeFiles/DormRestaurantManagementSystem_autogen_timestamp_deps.dir/build ╗.
+make[2]: quittant le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+[  0%] Built target DormRestaurantManagementSystem_autogen_timestamp_deps
+C:/PROGRA~2/GnuWin32/bin/bin/make  -f CMakeFiles/DormRestaurantManagementSystem_autogen.dir/build.make CMakeFiles/DormRestaurantManagementSystem_autogen.dir/depend
+make[2]: entrant dans le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+"C:/Program Files/CMake/bin/cmake.exe" -E cmake_depends "Unix Makefiles" "C:/Users/Expert Info/Desktop/CS/OOP/project" "C:/Users/Expert Info/Desktop/CS/OOP/project" "C:/Users/Expert Info/Desktop/CS/OOP/project/build" "C:/Users/Expert Info/Desktop/CS/OOP/project/build" "C:/Users/Expert Info/Desktop/CS/OOP/project/build/CMakeFiles/DormRestaurantManagementSystem_autogen.dir/DependInfo.cmake" "--color=" DormRestaurantManagementSystem_autogen
+make[2]: quittant le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+C:/PROGRA~2/GnuWin32/bin/bin/make  -f CMakeFiles/DormRestaurantManagementSystem_autogen.dir/build.make CMakeFiles/DormRestaurantManagementSystem_autogen.dir/build
+make[2]: entrant dans le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+make[2]: Rien Ó faire pour ½ CMakeFiles/DormRestaurantManagementSystem_autogen.dir/build ╗.
+make[2]: quittant le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+[  2%] Built target DormRestaurantManagementSystem_autogen
+C:/PROGRA~2/GnuWin32/bin/bin/make  -f CMakeFiles/DormRestaurantManagementSystem.dir/build.make CMakeFiles/DormRestaurantManagementSystem.dir/depend
+make[2]: entrant dans le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+"C:/Program Files/CMake/bin/cmake.exe" -E cmake_depends "Unix Makefiles" "C:/Users/Expert Info/Desktop/CS/OOP/project" "C:/Users/Expert Info/Desktop/CS/OOP/project" "C:/Users/Expert Info/Desktop/CS/OOP/project/build" "C:/Users/Expert Info/Desktop/CS/OOP/project/build" "C:/Users/Expert Info/Desktop/CS/OOP/project/build/CMakeFiles/DormRestaurantManagementSystem.dir/DependInfo.cmake" "--color=" DormRestaurantManagementSystem
+make[2]: quittant le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+C:/PROGRA~2/GnuWin32/bin/bin/make  -f CMakeFiles/DormRestaurantManagementSystem.dir/build.make CMakeFiles/DormRestaurantManagementSystem.dir/build
+make[2]: entrant dans le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+[  4%] Building CXX object CMakeFiles/DormRestaurantManagementSystem.dir/DormRestaurantManagementSystem_autogen/mocs_compilation.cpp.obj
+C:/msys64/mingw64/bin/g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/DormRestaurantManagementSystem.dir/includes_CXX.rsp -g -std=gnu++20 -MD -MT CMakeFiles/DormRestaurantManagementSystem.dir/DormRestaurantManagementSystem_autogen/mocs_compilation.cpp.obj -MF CMakeFiles/DormRestaurantManagementSystem.dir/DormRestaurantManagementSystem_autogen/mocs_compilation.cpp.obj.d -o CMakeFiles/DormRestaurantManagementSystem.dir/DormRestaurantManagementSystem_autogen/mocs_compilation.cpp.obj -c "C:/Users/Expert Info/Desktop/CS/OOP/project/build/DormRestaurantManagementSystem_autogen/mocs_compilation.cpp"
+make.exe : make[2]: *** 
+[CMakeFiles/DormRestaurantManagementSystem.dir/DormRestaurantManagementSystem_autogen/mocs_compilation.cpp.obj] Erreur 
+1
+At line:1 char:1
++ & "C:/PROGRA~2/GnuWin32/bin/bin/make.exe" -C build VERBOSE=1 2>&1 | O ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (make[2]: *** [C...p.obj] Erreur 1:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+make[2]: quittant le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+make[1]: *** [CMakeFiles/DormRestaurantManagementSystem.dir/all] Erreur 2
+make[1]: quittant le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗
+make: *** [all] Erreur 2
+make: quittant le rÚpertoire ½ C:/Users/Expert Info/Desktop/CS/OOP/project/build ╗

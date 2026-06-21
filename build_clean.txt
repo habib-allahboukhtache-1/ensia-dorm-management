@@ -1,0 +1,16 @@
+﻿[  0%] Built target DormRestaurantManagementSystem_autogen_timestamp_deps
+[  2%] Automatic MOC and UIC for target DormRestaurantManagementSystem
+[  2%] Built target DormRestaurantManagementSystem_autogen
+[  4%] Automatic RCC for resources/resources.qrc
+[  6%] Building CXX object CMakeFiles/DormRestaurantManagementSystem.dir/DormRestaurantManagementSystem_autogen/mocs_compilation.cpp.obj
+cmake : make.exe[2]: *** 
+[CMakeFiles/DormRestaurantManagementSystem.dir/DormRestaurantManagementSystem_autogen/mocs_compilation.cpp.obj] Erreur 
+1
+At line:1 char:75
++ ... mRestaurantManagementSystem_autogen; cmake --build build 2>&1 | Out-F ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (make.exe[2]: **...p.obj] Erreur 1:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+make.exe[1]: *** [CMakeFiles/DormRestaurantManagementSystem.dir/all] Erreur 2
+make.exe: *** [all] Erreur 2
